@@ -1,16 +1,16 @@
-## Hi there 👋
+<img src="ib-isac-bernardes-final-preta-sobre-branco.png" alt="Isac Bernardes — Desenvolvedor" width="600">
 
-<!--
-**isacbernardes/isacbernardes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Isac Bernardes
 
-Here are some ideas to get you started:
+**Desenvolvedor | Sistemas de Informação | Gestão de Equipes / Vendas**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Desenvolvedor focado em sistemas de informação, gestão de equipes e vendas.
+
+## Contato
+
+- E-mail (currículos, LinkedIn e oportunidades): contact@isacbernardes.com.br
+- LinkedIn: https://www.linkedin.com/in/isacbernardes
+
+## Projetos
+
+<!-- Adicione aqui os seus repositórios quando publicar os primeiros projetos. -->
